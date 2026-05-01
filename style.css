@@ -1,0 +1,492 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: white;
+}
+
+.container {
+    background: #000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.top {
+    height: 70vh;
+    background-image: url("https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1000");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.top::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.img1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.content {
+    position: absolute;
+    z-index: 2;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 900;
+    font-size: 24px;
+}
+
+.content h1{
+    color: white;
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+}
+.content p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-size: 16px;
+    width: 100%;
+    font-weight: 900;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.content span{    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    color: #B8965A;
+    padding: 12px;
+    text-align: center;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.logo {
+    z-index: 1000;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+#text-logo {
+    color: white;
+}
+
+.logo .part2 {
+    color: #B8965A;
+}
+
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    position: relative;
+    list-style: none;
+    padding: 0;
+    gap: 12px;
+}
+
+.nav-item{
+    padding: 1rem;
+    margin: 4px 0;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover, 
+.nav-item.active{
+    padding: 8px 20px;
+    background: #B8965A;
+}
+
+.nav-link{
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-item a span{
+    white-space: nowrap;
+}
+
+#home {
+    color: #B8965A;
+}
+#home:hover {
+    color: #ffffff;
+}
+
+.bottom {
+    background-color: whitesmoke;
+    padding-top: 10px;
+}
+
+.title-article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 120px;    
+}
+
+.title-article h1, h4 {
+    margin: 10PX 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.line {
+    width: 100px;
+    color: #B8965A;
+    background-color: #B8965A;
+    height: 5px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 50px;
+    background: white;
+    border-radius: 12px;
+    position: absolute;
+    bottom: -60px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.search button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    font-family: inherit;
+    border: none;
+    transition: all 0.3s ease;
+    margin-top: 28px;
+}
+
+.search button:hover {
+    background: #B8965A;
+}
+
+.location, .type, .price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.location i,
+.type i,
+.price i {
+    color: #666;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.location label,
+.type label,
+.price label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin: 0;
+}
+
+.location input,
+.type select,
+.price input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 200px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+    color: #333;
+} 
+
+.location input:focus,
+.type select:focus,
+.price input:focus {
+    border-color: #B8965A;
+}
+
+.icon-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.card-container {
+    width: 100%;
+display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 0 50px;
+}
+
+.card-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.cards {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 320px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.cards:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-content {
+    position: relative;
+}
+
+.card-content img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content > span:first-child {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #B8965A;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 18px;
+    z-index: 2;
+}
+
+.card-content > span:nth-child(3) {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin: 15px 20px 10px;
+}
+
+.card-content > p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #666;
+    font-size: 14px;
+    margin: 0 20px 15px;
+}
+
+.card-content > p i {
+    color: #B8965A;
+    font-size: 14px;
+}
+
+.card-Details {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    margin-top: 10px;
+}
+
+.card-Details p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #666;
+    font-size: 13px;
+}
+
+.card-Details i {
+    color: #B8965A;
+    font-size: 16px;
+}
+
+
+@media (max-width: 1024px) {
+    .box {
+        gap: 20px;
+        padding: 20px 30px;
+    }
+
+    .card-wrapper {
+        gap: 20px;
+    }
+
+    .cards {
+        width: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+
+
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .content h1 {
+        font-size: 30px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .content p {
+        white-space: normal;
+        font-size: 14px;
+        padding: 0 16px;
+    }
+
+    .content span {
+        white-space: normal;
+    }
+
+    .box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 20px;
+        width: 90%;
+        bottom: -200px; 
+    }
+
+    .location input,
+    .type select,
+    .price input {
+        width: 100%;
+    }
+
+    .location, .type, .price {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .search button {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .bottom {
+        padding-top: 220px;
+    }
+
+    .card-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .cards {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .title-article {
+        margin-top: 40px;
+    }
+
+    .title-article h1,
+    .title-article h4 {
+        white-space: normal;
+        padding: 0 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .content {
+        width: 90%;
+    }
+
+    .content h1 {
+        font-size: 18px;
+    }
+
+    .box {
+        width: 95%;
+        padding: 16px;
+        bottom: -200px;
+    }
+
+    .bottom {
+        padding-top: 240px;
+    }
+
+    .cards {
+        width: 95%;
+    }
+
+    .card-content img {
+        height: 200px;
+    }
+
+    .nav-item {
+        padding: 6px 12px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+}
